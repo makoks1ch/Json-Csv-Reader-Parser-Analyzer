@@ -1,0 +1,1 @@
+rootProject.name = "Java_Test_IM_Vasin_MO"
